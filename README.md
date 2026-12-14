@@ -1,5 +1,25 @@
 # PTCDiscovery
 
+## Interactive Research Atlas
+
+PCT Discovery now includes an interactive web platform for exploring the project's
+pan-cancer transcriptomics results. The atlas runs in the browser without an API
+key, a GPU, or model retraining.
+
+- **Cancer Atlas:** explore 10,438 TCGA tissue samples across 32 cancer cohorts
+  using interactive 2D and 3D UMAP and PCA projections.
+- **Gene Expression and Differential Expression:** compare expression distributions
+  for a panel of 106 genes and explore all 16,335 tested genes in each of the
+  11 precomputed limma contrasts.
+- **Gene Networks:** explore 2,047 relations automatically extracted from publications
+  and a separate layer of 50 candidate links predicted by the GNN. Extracted
+  relations link back to their sources; predicted links are labeled as hypotheses.
+- **Model Performance and Literature:** inspect the classifiers’ saved predictions
+  on 2,089 held-out samples, including errors, and search 657 publication records.
+
+See the [Research Atlas README](web/README.md) for screenshots, local setup,
+data sources, tests, and deployment instructions. For research use only.
+
 **Version 2 — Transcriptomics, evidence-aware knowledge graphs and biological link prediction**
 
 *Documentation updated 28 October 2026. GraphRAG integration is the next stage and is not yet implemented.*
